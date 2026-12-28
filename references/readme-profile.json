@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 230｜Negative-Space Monument: does not draw the photo's subject but leaves it as one huge, quiet white silhouette carved out of a field of dense, repeated, imperfect hand-drawn horizontal dashes (slight wobble, ink skips, breaks, like dry marker or screen print), so the abstract pattern reads first and the hidden form second, with one tiny naive whimsical figure interacting with or walking beside this monument; strictly flat graphic printing in at most three colours — warm off-white paper, one soft bright ink drawn from the photo, and black for the figure and text — with paper grain and slight misregistration, no gradients, shadows or volume, and a few small editorial words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-230 or asks for figure-ground reversal, negative-space silhouette or hand-hatched minimalist zine illustration from a photo.",
-  "short_description": "负形纪念碑：用密集手绘短线把主体留成巨大的白色负形，旁边只有一个极小的小人",
+  "short_description": "单色密横线·图地反转·公益倡议书：用密集手绘短线把主体留成巨大的白色负形，旁边只有一个极小的小人",
   "zh-CN": {
-    "name": "负形纪念碑",
+    "name": "单色密横线·图地反转·公益倡议书",
+    "old_name": "负形纪念碑",
+    "open": "干笔划过糙手的纸，铺满单色横线。笔锋绕开的地方留出大块白影，脚边站着一个黑墨小人。",
+    "points": [
+      {
+        "title": "一根草破开满纸横线",
+        "text": "叼草的白小猪那张，戴帽小人正往白影嘴边递草。珊瑚粉横线平着排，偏这根草斜着扎进空白。它一破开横线，白影和小人就接上了戏。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "干涩的油墨手感",
+        "text": "卷发墨镜男那张，真不像数码图。牛仔蓝横线都在抖，墨镜上还漏了墨。它像刚揭下的丝网印纸，摸着干涩粗粝，折起来夹进书里也顺手。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "主角不涂色不勾边，怎么撑起画面？只画背景，用单色横线把主角留成白影。这叫图地反转，靠背景的实托出主角的空。再加个黑墨小人互动，画面就活了。",
+    "trick_prompt": "米白粗纸底，单色手绘横线铺满背景，带抖动漏墨，主体留成巨大白剪影，边上加一个黑色小人互动，丝网质感。",
+    "when": "选轮廓鲜明、留成白影也清楚的照片。大耳朵狗、卷发人像、雪山，或弧形建筑都合适。",
     "tagline": "用密集的手绘短线把主体留成一块巨大的白色负形，旁边只站着一个极小的小人。",
     "look": "主体不直接画出来，而是被“留”出来：画面铺满密集、重复、不完美的手绘水平短线，略抖、漏墨、断续，像干性马克笔或丝网印刷，中间空出一块巨大、完整、安静的白色剪影，先看到抽象的线场，过一会儿才认出那是什么。一个极小、天真、有点俏皮的小人站在旁边，和这块白色纪念碑对照、穿行或陪伴。全图是平面印刷感，最多三种颜色：暖白纸底、一种从照片提炼的柔亮墨色，再加黑色，保留纸纹和轻微套印误差，没有渐变、阴影和体积。边角放几个小而轻的字。",
     "traits": [
