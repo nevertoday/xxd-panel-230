@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 230｜Negative-Space Monument: does not draw the photo's subject but leaves it as one huge, quiet white silhouette carved out of a field of dense, repeated, imperfect hand-drawn horizontal dashes (slight wobble, ink skips, breaks, like dry marker or screen print), so the abstract pattern reads first and the hidden form second, with one tiny naive whimsical figure interacting with or walking beside this monument; strictly flat graphic printing in at most three colours — warm off-white paper, one soft bright ink drawn from the photo, and black for the figure and text — with paper grain and slight misregistration, no gradients, shadows or volume, and a few small editorial words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-230 or asks for figure-ground reversal, negative-space silhouette or hand-hatched minimalist zine illustration from a photo.",
+  "skill_description": "XXD Panel 230｜Single-Colour Lines: does not draw the photo's subject but leaves it as one huge, quiet white silhouette carved out of a field of dense, repeated, imperfect hand-drawn horizontal dashes (slight wobble, ink skips, breaks, like dry marker or screen print), so the abstract pattern reads first and the hidden form second, with one tiny naive whimsical figure interacting with or walking beside this monument; strictly flat graphic printing in at most three colours — warm off-white paper, one soft bright ink drawn from the photo, and black for the figure and text — with paper grain and slight misregistration, no gradients, shadows or volume, and a few small editorial words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-230 or asks for figure-ground reversal, negative-space silhouette or hand-hatched minimalist zine illustration from a photo.",
   "short_description": "单色密横线·图地反转·公益倡议书：用密集手绘短线把主体留成巨大的白色负形，旁边只有一个极小的小人",
   "zh-CN": {
     "name": "单色密横线·图地反转·公益倡议书",
@@ -42,7 +42,24 @@
     ]
   },
   "en": {
-    "name": "Negative-Space Monument",
+    "name": "Single-Colour Lines · Figure-Ground Reversal · Advocacy Flyer",
+    "old_name": "Negative-Space Monument",
+    "open": "A dry brush drags across rough paper, filling it with single-colour horizontal lines. Where the strokes leave space, a big white silhouette shows up, with a tiny black-ink figure standing at its feet.",
+    "points": [
+      {
+        "title": "One stalk breaks the lines",
+        "text": "In the one with the white piglet chewing straw, a tiny figure in a cap holds a stalk of straw up towards the silhouette's mouth. The coral-pink lines run level across the page, except for this one stalk angling diagonally into the blank space. The second it breaks those horizontal lines, the silhouette and the figure click into the same scene.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "Dry, gritty ink feel",
+        "text": "The picture of the person with curly hair and sunglasses hardly looks digital. The denim-blue lines wobble all the way across, and the ink even skips on the sunglasses. It feels like a screenprint just pulled from the screen, dry and rough under your fingers, like a sheet you could fold up and tuck inside a book.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "How do you make a main subject stand out without colouring or outlining it? Only draw the background, using single-colour horizontal lines to leave the subject as a blank silhouette. That is figure-ground reversal. The filled-in background pushes the empty shape forward. Add a tiny black-ink figure interacting with it, and the whole thing comes alive.",
+    "trick_prompt": "Off-white rough paper background, single-colour hand-drawn horizontal lines covering the background with wobbly strokes and skipped ink, main subject left as a huge white silhouette, a small black-ink figure beside it interacting, screenprint texture.",
+    "when": "Pick a photo with a clear outline that still reads well as a blank silhouette. Dogs with big ears, portraits of people with curly hair, snowy mountains, or curved buildings all work great.",
     "tagline": "Leaves the subject as a huge white silhouette in dense hand-drawn dashes, with one tiny figure beside it.",
     "look": "The subject is not drawn but left out: the page is filled with dense, repeated, imperfect hand-drawn horizontal dashes, slightly shaky, skipping and broken like dry marker or screen print, and a huge, whole, quiet white silhouette is left empty in the middle, so you see the abstract field first and only then recognise the shape. One tiny, naive, slightly playful figure stands nearby, facing, crossing or keeping company with this white monument. Everything is flat and print-like in no more than three colours: warm off-white paper, one soft bright ink drawn from the photo, and black, with paper grain and slight misregistration and no gradients, shadows or volume. A few small, light words sit at the edges.",
     "traits": [
@@ -65,16 +82,33 @@
     ]
   },
   "ja": {
-    "name": "負の形のモニュメント",
-    "tagline": "密な手描きの短い線で主役を巨大な白い負の形として残し、そばにごく小さな人物を一人だけ置きます。",
+    "name": "単色の密な横線・図地反転・啓発リーフレット",
+    "old_name": "負の形のモニュメント",
+    "open": "ざらついた紙に、乾いた筆で単色の横線をぎっしり引いた画面です。描き残した場所がそのまま大きな白いシルエットになり、足元には黒いインクの小さな人が立っています。",
+    "points": [
+      {
+        "title": "横線を断ち切る1本の草",
+        "text": "草をくわえた白い子ブタの1枚では、帽子をかぶった小さな人が白いシルエットの口元へ草を差し出しています。コーラルピンクの横線が水平に並ぶなか、この1本の草だけが斜めに空白へ切り込んでいます。それが横線の流れを断ち切ることで、白いシルエットと小さな人にやり取りが生まれます。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "乾いたインクの手触り",
+        "text": "巻き髪でサングラスをかけた人の1枚は、デジタル絵とは思えません。デニムブルーの横線がどれも揺らいでいて、サングラスの部分にはインクのかすれや抜けも残っています。シルクスクリーンで刷ったばかりの紙のようで、触ると乾いたざらつきがありそうです。折って本に挟んでもしっくりきます。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "主役に色も輪郭線も使わずに、どう画面を持たせるのでしょうか。背景だけを描き、単色の横線で主役を白いシルエットとして残します。これが図地反転という手法で、ぎっしり詰まった背景が、主役の空白をくっきり浮かび上がらせます。そこへ、主役とやり取りする黒いインクの小さな人を添えると、絵がふっと動き出します。",
+    "trick_prompt": "生成りでざらついた紙地、揺らぎやインクのかすれ・抜けがある単色の手描き横線で背景を一面に埋め、主役は大きな白いシルエットとして抜き、そのそばに主役とやり取りする黒インクの小さな人を一人配置、シルクスクリーン印刷の質感。",
+    "when": "輪郭がはっきりしていて、白いシルエットにしてもすぐわかる写真が向いています。大きな耳の犬、巻き髪のポートレート、雪山、曲線のある建築などがよく合います。",
+    "tagline": "密な手描きの短い線で主役を巨大な白いシルエットとして残し、そばにごく小さな人を1人だけ立たせています。",
     "look": "主役は描かずに「残し」ます。画面は、密に繰り返す不完全な手描きの水平の短線で覆われ、線は少し震え、かすれ、途切れて、乾いたマーカーやシルクスクリーンのようです。その中に巨大で欠けのない静かな白いシルエットが空けられ、まず抽象的な線の場が見え、少し遅れて何の形かに気づきます。ごく小さく無邪気で少しおどけた人物がそばに立ち、この白い記念碑と向き合ったり、横切ったり、寄り添ったりします。全体は平面的な印刷の質感で、色は三色まで。暖かなオフホワイトの紙、写真から取った柔らかく明るいインク一色、そして黒。紙の目とわずかな版ずれを残し、グラデーション、影、立体感はありません。隅に小さく軽い文字が少し入ります。",
     "traits": [
-      "負の形のシルエット",
-      "密な手描きの短線",
+      "白抜きのシルエット",
+      "密な手描きの短い線",
       "白いモニュメント",
-      "ごく小さな素朴な人物",
-      "特色三色",
-      "平面的な印刷"
+      "ごく小さく素朴な人",
+      "特色3色",
+      "フラットな印刷"
     ],
     "good": [
       "輪郭だけで一目でわかる主役：山、猫、一本の木、灯台",
@@ -88,16 +122,33 @@
     ]
   },
   "ko": {
-    "name": "네거티브 스페이스 기념비",
-    "tagline": "촘촘한 손그림 짧은 선 속에 주인공을 거대한 흰 음형으로 남기고, 옆에 아주 작은 인물 하나만 둡니다.",
+    "name": "촘촘한 단색 가로선 · 도지 반전 · 공익 캠페인 리플릿",
+    "old_name": "네거티브 스페이스 기념비",
+    "open": "마른 붓이 거친 종이를 지나가며 단색 가로선으로 화면을 채워요. 붓이 비켜 간 자리엔 커다란 흰 실루엣이 남고, 발치에 검은 잉크로 그린 작은 사람이 서 있어요.",
+    "points": [
+      {
+        "title": "가로선을 가른 풀 한 줄기",
+        "text": "풀을 문 흰 아기 돼지 그림을 보세요. 모자를 쓴 작은 사람이 흰 실루엣의 입가로 풀을 내밀어요. 코랄 핑크 가로선이 나란히 깔린 사이로 이 풀 한 줄기만 비스듬히 여백을 파고들어요. 가로선이 여기서 한 번 끊기면서, 실루엣과 작은 사람 사이에 이야기가 시작돼요.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "거칠고 마른 잉크 촉감",
+        "text": "곱슬머리에 선글라스를 쓴 사람 그림을 보세요. 도무지 디지털 그림 같지 않아요. 데님 블루 가로선은 하나같이 미세하게 떨리고, 선글라스에는 잉크가 군데군데 비어 있어요. 실크스크린 판에서 막 떼어 낸 종이처럼 만지면 까슬하고 거친 느낌이 들고, 접어서 책 사이에 끼워 두기에도 편할 것 같아요.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "주인공에 색도 안 칠하고 테두리도 안 그리는데, 어떻게 중심이 잡힐까요? 배경만 단색 가로선으로 채워서 주인공을 흰 실루엣으로 남겨 두는 거예요. 배경의 채움으로 주인공의 비움을 살려 내는 '도지 반전' 기법이에요. 여기에 검은 잉크로 그린 작은 사람을 곁들여 실루엣과 상호작용하게 하면, 화면이 금세 살아나요.",
+    "trick_prompt": "미색 거친 종이 바탕, 단색 손그림 가로선으로 가득 채운 배경, 선의 떨림과 잉크가 군데군데 빈 느낌, 피사체는 거대한 흰 실루엣으로 남김, 옆에 상호작용하는, 검은 잉크로 그린 작은 사람 한 명 추가, 실크스크린 질감.",
+    "when": "윤곽이 또렷해서 흰 실루엣으로 남겨도 단번에 알아볼 수 있는 사진을 고르세요. 귀가 큰 강아지, 곱슬머리 인물 사진, 설산, 곡선형 건축물 모두 잘 어울려요.",
+    "tagline": "손으로 촘촘히 그린 짧은 선으로 배경을 채워 주인공을 거대한 흰 실루엣으로 남기고, 옆에는 아주 작은 사람 한 명만 서 있습니다.",
     "look": "주인공은 그리지 않고 ‘남겨’ 둡니다. 화면은 촘촘하게 반복되는 불완전한 손그림 가로 짧은 선으로 덮이고, 선은 살짝 떨리고 잉크가 비고 끊겨 마른 마커나 실크스크린 같습니다. 그 가운데 거대하고 온전하며 조용한 흰 실루엣이 비워져 있어, 먼저 추상적인 선의 장이 보이고 조금 뒤에야 무슨 형태인지 알아차립니다. 아주 작고 천진하며 살짝 장난스러운 인물 하나가 옆에 서서 이 흰 기념비와 마주하거나, 지나가거나, 곁을 지킵니다. 전체는 평면적인 인쇄 느낌이고 색은 세 가지 이내입니다. 따뜻한 오프화이트 종이, 사진에서 뽑은 부드럽고 밝은 잉크 한 가지, 그리고 검정. 종이결과 약간의 판 어긋남을 남기고, 그러데이션, 그림자, 입체감은 없습니다. 모서리에 작고 가벼운 글자가 조금 들어갑니다.",
     "traits": [
-      "음형 실루엣",
-      "촘촘한 손그림 짧은 선",
-      "흰 기념비",
-      "아주 작은 서툰 인물",
-      "별색 세 가지",
-      "평면 인쇄"
+      "네거티브 스페이스 실루엣",
+      "손으로 촘촘히 그린 짧은 선",
+      "기념비 같은 흰 실루엣",
+      "서툴게 그린 아주 작은 사람",
+      "세 가지 별색",
+      "평면적인 인쇄 느낌"
     ],
     "good": [
       "윤곽만으로 한눈에 알아볼 수 있는 주인공: 산, 고양이, 나무, 등대",
@@ -111,15 +162,32 @@
     ]
   },
   "ar": {
-    "name": "نصب من الفراغ السلبي",
-    "tagline": "يترك العنصر الرئيسي ظلاً أبيض ضخماً وسط خطوط قصيرة كثيفة مرسومة باليد، وإلى جانبه شخص صغير جداً وحيد.",
+    "name": "خطوط أفقية كثيفة بلون واحد · عكس الشكل والأرضية · نشرة توعوية",
+    "old_name": "نصب من الفراغ السلبي",
+    "open": "فرشاة شبه جافة تمر على ورق خشن، فتغطيه بخطوط أفقية بلون واحد. وما تتجاوزه الفرشاة يترك صورةً ظليةً بيضاء كبيرةً، وعند أسفلها يقف شخص صغير بالحبر الأسود.",
+    "points": [
+      {
+        "title": "عود قش يشق الخطوط الأفقية",
+        "text": "في صورة الخنزير الصغير الأبيض الذي يمسك عود قش في فمه، يمد شخص صغير يرتدي قبعة عوداً نحو فم الصورة الظلية البيضاء. تصطف الخطوط الأفقية مستوية بلون وردي مرجاني، غير أن هذا العود يمتد مائلاً إلى داخل الفراغ الأبيض. لحظة شقّه للخطوط، تلتقي الصورة الظلية البيضاء والشخص الصغير في مشهد واحد.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "الملمس الجاف لحبر الطباعة",
+        "text": "في صورة الشخص ذي الشعر المجعد والنظارة الشمسية، لا يبدو العمل رقمياً أبداً. ترتجف الخطوط الأفقية بلون أزرق الجينز جميعها، وحتى النظارة فيها انقطاع في الحبر. يبدو كورقة سُحبت للتو من الشاشة الحريرية، ملمسها جاف وخشن، ويسهل طيّها وحفظها داخل كتاب.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "كيف يشغل العنصر الرئيسي اللوحة بلا لون ولا حدود؟ ارسم الخلفية وحدها بخطوط أفقية من لون واحد، واتركه صورةً ظليةً بيضاء. هذا هو عكس الشكل والأرضية: امتلاء الخلفية يُظهر فراغ العنصر. أضف شخصاً صغيراً بالحبر الأسود يتفاعل معه، فتدبّ الحياة في الصورة.",
+    "trick_prompt": "ورق خشن بلون أبيض عاجي، خطوط أفقية مرسومة باليد بلون واحد تملأ الخلفية مع ارتجاف وانقطاع في الحبر، ويُترك العنصر الرئيسي صورةً ظليةً بيضاء ضخمةً، ويُضاف بجانبه شخص صغير بالحبر الأسود يتفاعل معه، بملمس طباعة الشاشة الحريرية.",
+    "when": "اختر صوراً يكون محيط الشكل فيها واضحاً، وتبقى مفهومة حتى حين تتحول إلى صورة ظلية بيضاء. تناسب هذا الأسلوب صور كلب ذي أذنين كبيرتين، أو بورتريه بشعر مجعد، أو جبل مغطى بالثلج، أو مبنى مقوّس.",
+    "tagline": "تترك الخطوط القصيرة الكثيفة المرسومة باليد العنصر الرئيسي صورةً ظليةً بيضاء ضخمةً، ولا يقف بجانبه إلا شخص صغير جداً.",
     "look": "لا يُرسم العنصر بل يُترك فارغاً: تمتلئ الصفحة بخطوط أفقية قصيرة كثيفة متكررة غير متقنة مرسومة باليد، مرتعشة قليلاً ومتقطعة وفيها فجوات حبر كأنها بقلم تحديد جاف أو طباعة حريرية، وفي وسطها يُترك ظل أبيض ضخم كامل هادئ، فترى أولاً حقل الخطوط المجرد ثم تتعرف على الشكل بعد لحظة. يقف قربه شخص صغير جداً ساذج فيه شيء من المرح، يواجه هذا النصب الأبيض أو يعبر بجانبه أو يرافقه. كل شيء مسطّح بإحساس الطباعة وبثلاثة ألوان على الأكثر: ورق أبيض مائل إلى الدفء، وحبر واحد ناعم مشرق مستخلص من الصورة، والأسود، مع ملمس الورق وانزياح طباعي خفيف، دون تدرجات أو ظلال أو حجم. وتظهر في الأطراف كلمات قليلة صغيرة خفيفة.",
     "traits": [
-      "ظل من الفراغ السلبي",
-      "خطوط يدوية قصيرة كثيفة",
-      "نصب أبيض",
-      "شخص ساذج صغير جداً",
-      "ثلاثة ألوان موضعية",
+      "صورة ظلية بالمساحة السلبية",
+      "خطوط قصيرة كثيفة مرسومة باليد",
+      "كتلة بيضاء مهيبة",
+      "شخص صغير جداً مرسوم ببساطة طفولية",
+      "ثلاثة ألوان طباعة خاصة",
       "طباعة مسطحة"
     ],
     "good": [

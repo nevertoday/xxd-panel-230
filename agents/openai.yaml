@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 230"
   short_description: "单色密横线·图地反转·公益倡议书：用密集手绘短线把主体留成巨大的白色负形，旁边只有一个极小的小人"
-  default_prompt: "Use $xxd-panel-230 to turn my photo into Negative-Space Monument artwork."
+  default_prompt: "Use $xxd-panel-230 to turn my photo into Single-Colour Lines artwork."

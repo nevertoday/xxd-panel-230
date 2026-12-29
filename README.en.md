@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 230｜Negative-Space Monument
+# XXD Panel 230｜Single-Colour Lines · Figure-Ground Reversal · Advocacy Flyer
 
 **Leaves the subject as a huge white silhouette in dense hand-drawn dashes, with one tiny figure beside it.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A dry brush drags across rough paper, filling it with single-colour horizontal lines. Where the strokes leave space, a big white silhouette shows up, with a tiny black-ink figure standing at its feet.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="One stalk breaks the lines"><br><strong>One stalk breaks the lines</strong><br>In the one with the white piglet chewing straw, a tiny figure in a cap holds a stalk of straw up towards the silhouette's mouth. The coral-pink lines run level across the page, except for this one stalk angling diagonally into the blank space. The second it breaks those horizontal lines, the silhouette and the figure click into the same scene.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="Dry, gritty ink feel"><br><strong>Dry, gritty ink feel</strong><br>The picture of the person with curly hair and sunglasses hardly looks digital. The denim-blue lines wobble all the way across, and the ink even skips on the sunglasses. It feels like a screenprint just pulled from the screen, dry and rough under your fingers, like a sheet you could fold up and tuck inside a book.</td>
+  </tr>
+</table>
+
+**Steal this trick:** How do you make a main subject stand out without colouring or outlining it? Only draw the background, using single-colour horizontal lines to leave the subject as a blank silhouette. That is figure-ground reversal. The filled-in background pushes the empty shape forward. Add a tiny black-ink figure interacting with it, and the whole thing comes alive.
+
+Copy this line:
+
+> Off-white rough paper background, single-colour hand-drawn horizontal lines covering the background with wobbly strokes and skipped ink, main subject left as a huge white silhouette, a small black-ink figure beside it interacting, screenprint texture.
+
+**When to use it:** Pick a photo with a clear outline that still reads well as a blank silhouette. Dogs with big ears, portraits of people with curly hair, snowy mountains, or curved buildings all work great.
+
+**Formerly:** Negative-Space Monument<br>**Keywords:** Negative-space silhouette · Dense hand-drawn dashes · White monument · Tiny naive figure · Three spot colours · Flat print
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 230 prompt.
 
-- **What it looks like:** The subject is not drawn but left out: the page is filled with dense, repeated, imperfect hand-drawn horizontal dashes, slightly shaky, skipping and broken like dry marker or screen print, and a huge, whole, quiet white silhouette is left empty in the middle, so you see the abstract field first and only then recognise the shape. One tiny, naive, slightly playful figure stands nearby, facing, crossing or keeping company with this white monument. Everything is flat and print-like in no more than three colours: warm off-white paper, one soft bright ink drawn from the photo, and black, with paper grain and slight misregistration and no gradients, shadows or volume. A few small, light words sit at the edges.
-- **Keywords:** Negative-space silhouette · Dense hand-drawn dashes · White monument · Tiny naive figure · Three spot colours · Flat print
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
